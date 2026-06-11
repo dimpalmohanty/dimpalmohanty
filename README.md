@@ -10,13 +10,13 @@ Building scalable web applications, AI-powered products, and modern user experie
 
 <p align="center">
   <a href="https://www.linkedin.com/in/dimpal-mohanty-0061a921b/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://dimpalmohanty-portfolio.netlify.app/">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge">
+    <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
   <a href="mailto:dimpalmohanty44@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Reach_Me-red?style=for-the-badge">
+    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
 </p>
 
