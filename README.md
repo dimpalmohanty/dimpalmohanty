@@ -1,16 +1,184 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Dimpal Mohanty</h1>
 
-<!--
-**dimpalmohanty/dimpalmohanty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">
+Full Stack Developer • React • Django • AI Enthusiast
+</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+Building scalable web applications, AI-powered products, and modern user experiences.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
+  </a>
+  <a href="https://dimpalmohanty-portfolio.netlify.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-success?style=for-the-badge">
+  </a>
+  <a href="mailto:dimpalmohanty44@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Reach_Me-red?style=for-the-badge">
+  </a>
+</p>
+
+---
+
+# 🚀 About Me
+
+```javascript
+const dimpal = {
+    location: "Odisha, India",
+    role: "Full Stack Developer",
+    education: "Master of Computer Applications",
+    currentFocus: [
+        "AI Applications",
+        "React Ecosystem",
+        "Django APIs",
+        "System Design"
+    ],
+    funFact: "Odissi Classical Dancer 💃"
+}
+```
+
+💻 Former **Junior Software Engineer @ SynapseIndia**
+
+🎯 Passionate about building products that solve real-world problems
+
+⚡ Strong experience with React.js, Django REST Framework, PostgreSQL & AI integrations
+
+🌱 Currently exploring:
+- AI Agents
+- OpenAI Integrations
+- LLM Applications
+- Automation Systems
+- Mobile Development
+
+---
+
+# 🛠️ Tech Arsenal
+
+### Frontend
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,materialui" />
+</p>
+
+### Backend
+
+<p>
+<img src="https://skillicons.dev/icons?i=python,django,nodejs" />
+</p>
+
+### Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=postgres,mongodb" />
+</p>
+
+### Tools
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vscode" />
+</p>
+
+---
+
+# 🏆 Featured Projects
+
+### 🤖 AwareNow
+
+AI-powered civic engagement platform using:
+
+- OpenAI GPT
+- Django
+- PostgreSQL
+- React.js
+- Celery
+
+✨ Real-time notifications, AI interactions, automated workflows
+
+---
+
+### ⚽ Sports Prediction Platform
+
+- Django REST APIs
+- PostgreSQL
+- React.js
+- Prediction & scoring engine
+
+✨ Real-time sports analytics and predictions
+
+---
+
+### 🌍 Namaste Westside
+
+Tourism discovery platform
+
+- React.js
+- AI Chatbot
+- Dialogflow CX
+- Event Management
+
+✨ Personalized travel experiences
+
+---
+
+### 💬 Visa Advisory Chatbot
+
+- Django REST
+- React.js
+- Twilio WhatsApp
+- HubSpot CRM
+
+✨ Automated visa guidance & eligibility assessment
+
+---
+
+# 📊 GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=dimpalmohanty&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=dimpalmohanty&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dimpalmohanty&layout=compact&theme=tokyonight" />
+</p>
+
+---
+
+# 🏅 Achievements
+
+🏆 Junior Software Engineer @ SynapseIndia
+
+🏆 IBM SkillsBuild Internship Program
+
+🏆 TCS iON Career Edge Certification
+
+🏆 Oasis Infobyte Web Development Internship
+
+---
+
+# 🎭 Beyond Development
+
+When I'm not coding, you'll find me:
+
+🎵 Practicing Odissi Classical Dance
+
+📚 Learning emerging technologies
+
+🤖 Experimenting with AI tools
+
+☕ Building side projects
+
+---
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=dimpalmohanty&label=Profile+Views&color=blueviolet&style=flat" />
+</p>
+
+<h3 align="center">
+⭐ Thanks for visiting my profile ⭐
+</h3>
