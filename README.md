@@ -9,7 +9,7 @@ Building scalable web applications, AI-powered products, and modern user experie
 </p>
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="https://www.linkedin.com/in/dimpal-mohanty-0061a921b/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
   </a>
   <a href="https://dimpalmohanty-portfolio.netlify.app/">
@@ -83,6 +83,51 @@ const dimpal = {
 ---
 
 # 🏆 Featured Projects
+
+### 🚀 Katraa
+
+**Next.js · TypeScript · Supabase**
+
+Enterprise workflow and task management platform designed for organizations with hierarchical approval flows and role-based access.
+
+✨ Key Features
+
+- Multi-stage task lifecycle:
+  - Todo
+  - In Progress
+  - Review
+  - Completed
+
+- Role-based access control:
+  - Employee
+  - HR
+  - Admin
+  - Super Admin
+
+- Supabase RLS (Row Level Security) for secure data visibility
+
+- Multi-assignee task management
+
+- Task acknowledgment workflow
+
+- Real-time notifications and status updates
+
+- Custom-built Calendar System
+  - Designed completely from scratch
+  - Task scheduling
+  - Due date management
+  - Team visibility
+
+- Responsive modern UI built with Next.js and TypeScript
+
+**Tech Stack**
+- Next.js
+- TypeScript
+- Supabase
+- PostgreSQL
+- Tailwind CSS
+
+🎯 Built to streamline organizational workflows, approvals, task tracking, and team collaboration.
 
 ### 🤖 AwareNow
 
